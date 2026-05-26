@@ -1,0 +1,4 @@
+data.json
+models/ggml-base.bin
+models/ggml-small.bin
+samples/*.wav

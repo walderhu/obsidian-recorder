@@ -1,0 +1,51 @@
+.voice-recorder-indicator {
+    position: fixed;
+    top: 14px;
+    right: 18px;
+    z-index: var(--layer-popover, 1000);
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 7px 9px 7px 11px;
+    color: var(--text-normal);
+    background: var(--background-primary);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 999px;
+    box-shadow: var(--shadow-s);
+    font-size: var(--font-ui-small);
+}
+
+.voice-recorder-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--color-red);
+    animation: voice-recorder-pulse 1.1s infinite ease-in-out;
+}
+
+.voice-recorder-label {
+    min-width: 70px;
+    font-variant-numeric: tabular-nums;
+    font-weight: var(--font-semibold);
+}
+
+.voice-recorder-stop {
+    padding: 2px 9px;
+    height: auto;
+}
+
+.voice-recorder-indicator.is-processing .voice-recorder-dot {
+    background: var(--interactive-accent);
+    animation: none;
+}
+
+@keyframes voice-recorder-pulse {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.4;
+        transform: scale(0.82);
+    }
+}

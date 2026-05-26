@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-recorder",
+  "name": "Voice Recorder Transcription",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Record voice notes and insert an AI transcription into the current note.",
+  "author": "Local",
+  "isDesktopOnly": true
+}
